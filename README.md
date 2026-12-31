@@ -7,6 +7,7 @@ My background combines computer engineering, civil engineering and public-sector
 ## Featured projects
 
 - [Virtual CFO](https://github.com/TurkiAlturki/virtual-cfo) - Bachelor's graduation project. A full-stack financial management platform for Norwegian SMBs with FastAPI, React, two-factor authentication, an AI advisor, GDPR data export and Docker with HTTPS.
+- [Oslo Bysykkel Demand Forecasting](https://github.com/TurkiAlturki/oslo-bysykkel-demand-forecasting) - Machine learning project forecasting hourly Oslo City Bike trip demand, comparing a baseline, Random Forest and a PyTorch MLP on open data.
 - [Sultan Side Restaurant Management System](https://github.com/TurkiAlturki/Ikt201-Sultan_side) - ASP.NET Core restaurant platform with menu management, table reservations, reviews, Stripe payments, a Google Gemini chatbot and an admin area.
 - [Photo Editor](https://github.com/TurkiAlturki/photo-editor) - Browser-based image editor with crop, filters, drawing, text, shapes, stickers and layers.
 
